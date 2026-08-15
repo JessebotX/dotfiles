@@ -15,7 +15,7 @@ export XDG_DATA_HOME="${HOME}/.local/share"
 export XDG_STATE_HOME="${HOME}/.local/state"
 export USER_SYS="${HOME}/sys"
 export USER_SYNC="${HOME}/sync"
-export USER_SRC="${HOME}/src"
+export USER_SRC="${HOME}/Projects"
 export USER_APPLICATIONS="${USER_SYS}/bin"
 export USER_SCRIPTS="${USER_SYS}/bin/scripts"
 export USER_DOTFILES="${USER_SYS}/dotfiles"
@@ -32,10 +32,10 @@ fi
 
 alias ?="${USER_SCRIPTS}/search" # script that looks things up using lynx, etc.
 alias e="${EDITOR:-vi}"
-alias ee="neovide"
 
 if [ -n "$(command -v emacs)" ]; then
     alias runemacs="emacs & disown"
+    alias ee="emacs"
 fi
 
 # Add an "alert" alias for long running commands.  Use like so: sleep 10; alert
@@ -99,6 +99,9 @@ export PATH="${PATH}:/usr/local/go/bin:${GOPATH}/bin"
 ### GTK 2
 export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc":"$XDG_CONFIG_HOME/gtk-2.0/gtkrc.mine"
 
+### Helix
+export HELIX_RUNTIME="${USER_SYS}/helix/runtime"
+
 ### Lynx
 export LYNX_CFG="${XDG_CONFIG_HOME}/lynx/lynx.cfg"
 
@@ -126,7 +129,7 @@ export PYTHONUSERBASE="${XDG_DATA_HOME}/python"
 
 if [ -n "$(command -v python)" ]; then
     alias pyv="source ./.venv/bin/activate"
-    alias zephv="source ${USER_SRC}/zephyrproject/.venv/bin/activate"
+    # alias zephv="source ${USER_SRC}/zephyrproject/.venv/bin/activate"
 fi
 
 ### Rust
