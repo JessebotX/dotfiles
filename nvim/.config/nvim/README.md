@@ -1,4 +1,0 @@
-# Neovim
-
-My `nvim` configuration.
-
