@@ -13,5 +13,10 @@ shell-integration-features = no-cursor
 
 keybind = alt+j=scroll_page_lines:1
 keybind = alt+k=scroll_page_lines:-1
-keybind = alt+shift+j=scroll_page_fractional:0.9
-keybind = alt+shift+k=scroll_page_fractional:-0.9
+keybind = alt+shift+j=scroll_page_fractional:1
+keybind = alt+shift+k=scroll_page_fractional:-1
+
+keybind = alt+ctrl+t=new_tab
+keybind = alt+ctrl+h=previous_tab
+keybind = alt+ctrl+l=next_tab
+keybind = alt+ctrl+w=close_tab
